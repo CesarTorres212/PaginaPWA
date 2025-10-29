@@ -1,0 +1,76 @@
+{
+    "name": "Cesar Gabriel Orozco Torres",
+    "short_name": "PWA_Dlowos",
+    "version": 1.0,
+    "manifest_version": 3,
+    "description": "PWA example :)",
+    "permissions": ["storage", "tabs"],
+    "start_url": "/index.html?utm_source=web_app_manifest",
+    "display": "portrait",
+    "theme_color": "#221473",
+    "scope": "./",
+    "background_color": "#FFFFFF",
+    "lang": "es-MX",
+    "icons": [
+{
+        "src": "16x16.png",
+        "sizes": "16x16",
+        "type": "image/png",
+        "purpose": "any"
+    },
+    {
+        "src": "32x32.png",
+        "sizes": "32x32",
+        "type": "image/png",
+        "purpose": "any"
+    },
+    {
+        "src": "64x64.png",
+        "sizes": "64x64",
+        "type": "image/png",
+        "purpose": "any"
+    },
+    {
+        "src": "96x96.png",
+        "sizes": "96x96",
+        "type": "image/png",
+        "purpose": "any"
+    },
+    {
+        "src": "128x128.png",
+        "sizes": "128x128",
+        "type": "image/png",
+        "purpose": "any"
+    },
+    {
+        "src": "192x192.png",
+        "sizes": "192x192",
+        "type": "image/png",
+        "purpose": "any"
+    },
+    {
+        "src": "256x256.png",
+        "sizes": "256x256",
+        "type": "image/png",
+        "purpose": "any"
+    },
+    {
+        "src": "384x384.png",
+        "sizes": "384x384",
+        "type": "image/png",
+        "purpose": "any"
+    },
+    {
+        "src": "512x512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "any"
+    },
+    {
+        "src": "1024x1024.png",
+        "sizes": "1024x1024",
+        "type": "image/png",
+        "purpose": "any"
+    }
+    ]
+}
